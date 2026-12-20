@@ -1,0 +1,25 @@
+# Changes here will be overwritten by Copier; DO NOT edit manually.
+_commit: v1.16.0
+_src_path: gh:stromy-org/claude-plugin-template
+author_name: William Masquelier
+client_name: Vivatbet
+client_slug: vivatbet
+description: 'Claude plugin for Vivatbet: branded documents through stromy-format
+    and verified contact lookups through the toolkit connector'
+display_name: Vivatbet
+enable_stromy_format: true
+github_org: stromy-org
+include_mcp: false
+include_node: true
+include_python: true
+marketplace_slug: vivatbet-marketplace
+mcp_servers:
+-   connector: true
+    name: toolkit
+    transport: http
+    url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
+plugin_name: Vivatbet Deliverables
+plugin_slug: vivatbet
+provider_targets: claude
+repo_slug: vivatbet-plugin
+version: 0.1.0

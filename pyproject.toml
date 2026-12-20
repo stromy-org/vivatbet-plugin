@@ -1,0 +1,6 @@
+[project]
+name = "vivatbet"
+version = "0.1.0"
+description = "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
+requires-python = ">=3.11"
+dependencies = []

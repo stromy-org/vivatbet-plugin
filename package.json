@@ -1,0 +1,7 @@
+{
+  "name": "vivatbet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector",
+  "dependencies": {}
+}

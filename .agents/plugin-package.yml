@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/stromy-org/stromy-org/main/scripts/plugin-package.schema.json
+# CANONICAL plugin package (ORG-PLAN-165) — the ONLY authored source of this
+# plugin's identity, version, targets, skills and marketplace listing. Every
+# provider manifest (plugin.json, mcp.json, .claude-plugin/, .codex-plugin/, and
+# gemini-extension.json only when gemini is a target) and the paired marketplace
+# entry are generated from it:
+# edit here, then run from stromy-org
+#   ./scripts/sync.sh plugin-packages --write --plugin <this repo>
+# Seeded ONCE by the template and never rendered again; .copier-answers.yml is
+# template provenance, never release state. Skills are registered here
+# automatically by the stub and local-skill syncs as they are mirrored in.
+schema_version: 1
+identity:
+  name: vivatbet
+  display_name: "Vivatbet"
+  version: 0.1.0
+  description: "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
+  author:
+    name: stromy-org
+  repository: https://github.com/stromy-org/vivatbet-plugin
+  license: UNLICENSED
+  keywords: []
+targets: ["claude"]
+portable_capabilities: {}
+skills:
+  include: []
+marketplace:
+  name: vivatbet-marketplace
+  repository: https://github.com/stromy-org/vivatbet-marketplace
+  description: "Plugin marketplace for Vivatbet plugins"
+  entry_description: "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
+  owner:
+    name: stromy-org
