@@ -1,0 +1,289 @@
+{
+  "version": "1.0",
+  "fonts": [
+    {
+      "family": "Atkinson Hyperlegible Next",
+      "weight": 400,
+      "style": "normal",
+      "sha256": "5a455d1cfa099b601ab70751bb9673e8fe1854dc4500c80e1a220d0d75e31745",
+      "mime": "font/ttf",
+      "name": "AtkinsonHyperlegibleNext[wght].ttf",
+      "weight_range": [
+        200,
+        800
+      ]
+    },
+    {
+      "family": "Chivo",
+      "weight": 500,
+      "style": "normal",
+      "sha256": "801674cbeff749011a0186b2c932dc9158187a8ca4ca6598db2a1f5c7c4342d1",
+      "mime": "font/ttf",
+      "name": "Chivo[wght].ttf",
+      "weight_range": [
+        100,
+        900
+      ]
+    },
+    {
+      "family": "Roboto Mono",
+      "weight": 400,
+      "style": "normal",
+      "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b",
+      "mime": "font/ttf",
+      "name": "RobotoMono[wght].ttf",
+      "weight_range": [
+        100,
+        700
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "name": "app-icon.svg",
+      "sha256": "4fe95c234d902d2eadb9dbf7cb1d791c787052d12629d518405853e66bc36975",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "data-grid-on-dark.svg",
+      "sha256": "751067bd9cbded1e06312674647276b94f247761c7bc607ad5fe8b10ddda38f4",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "data-grid.svg",
+      "sha256": "9451e91dfbaa8607bd4bbfe33e5c089b4a301673fd1a3ad088de9d37285204b4",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "favicon-16.png",
+      "sha256": "9319d1c0192c1acba0bccd0dac07b5914802f84369193f0bda4281e29526a059",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-180.png",
+      "sha256": "a5c88a20f54831344826884a330e4fc481b3030c4617de62c6274c41ca77fdc9",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-192.png",
+      "sha256": "ac9017c232c74990005379d76535e7b7e0966d68af1af2238459d11cf522f78f",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-32.png",
+      "sha256": "d94d8bee15441fefad761e8617e4f38d10b15e9865bc092954412fa8f9e33e39",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-512.png",
+      "sha256": "c9822d5089710d7fe7e7e66850dc44b95ce644e461ba14a0b73bc4224e3ec5f5",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon.svg",
+      "sha256": "a3f03e7ff4a945a12ffeee6c11362bc55b40815f4ed10cce7dd470b69b9d0c29",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "full-stop.svg",
+      "sha256": "553f18665c62ea5df7891b8d13d4d23ff996925133135aefe0005ab17be3b64b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "pitch-lines-on-dark.svg",
+      "sha256": "ed3fe21aacb1de57bf021c82e8c368b5beab6bcb5d566be13e15a61c3cb307f6",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "pitch-lines.svg",
+      "sha256": "c12b1637c4a302961053b6ba710374eff62785a151a499af631510073597d482",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "vivatbet-monogram-on-dark.svg",
+      "sha256": "3c4e081afd6be61bfe484f3c7c76aba48ee654fa205900741cda35ba1f3bb971",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "vivatbet-monogram-on-light.svg",
+      "sha256": "4bbe4db222e58ac03809a9cd88ea32f388427073955627a8fb40e47fcc2dac95",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "vivatbet-wordmark-on-dark-mono.png",
+      "sha256": "0e6a034e4827322bd0bb9d488e62615305db21a013f26bd2c8e66e54940c687f",
+      "mime": "image/png"
+    },
+    {
+      "name": "vivatbet-wordmark-on-dark-mono.svg",
+      "sha256": "98bd69ae5c370ef1740161663756582ba29bd1dec04f2f08a692e374c62cc11e",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "vivatbet-wordmark-on-dark.png",
+      "sha256": "355254d9a1fba081222a4424505d78b4867f3cc8925503901b49aa0aa5c7caa5",
+      "mime": "image/png"
+    },
+    {
+      "name": "vivatbet-wordmark-on-dark.svg",
+      "sha256": "690b1508871e87bd06e3271275dc3ccc1321358f3b70219190794d82e2a75150",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "vivatbet-wordmark-on-light.png",
+      "sha256": "c5358beef96287994c3ebbd53462364f32f88510b556710074789e0cff62ccb2",
+      "mime": "image/png"
+    },
+    {
+      "name": "vivatbet-wordmark-on-light.svg",
+      "sha256": "ee005dc087231288cfc96fc5b042709736e8c3697ec27431c17edcb2aa2dcec1",
+      "mime": "image/svg+xml"
+    }
+  ],
+  "images": [
+    {
+      "name": "library:ground-centre-circle",
+      "sha256": "f54c44ea60fc1df816de87cce04958cea9fe0f6dfa38ead8288e15b55ce14083",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-corner",
+      "sha256": "845b4ea2fe43b0b357796d71067803bb9d475096fe3cef4bfeadbc3efe16c6aa",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-dawn-wide",
+      "sha256": "45556f9d22981d0baed6c81b7aa8c521128d498989dc58e4e53a3ac872a9fa01",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-dugout",
+      "sha256": "18bb3551990d56c08677b5a6a1f7c11f351d5fdb0048150b84a6629136ef79f0",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-goal-fog",
+      "sha256": "f2f3e7ee234da4a4ef1a141de22a80a47aa63d053b83f4ad68dd2888abc297e7",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-mast",
+      "sha256": "1402e6e97d4fcbdbd2a74b6971cd3df173cb3079d991c3c542ae36ee4a3befec",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-roofline",
+      "sha256": "3c3f44eeb981df59ed2e84cd5f8b0620a98967892c9e86fe28c595f26aa909cd",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-seats",
+      "sha256": "1808408a5ccb7d242b6513b0d9c6f95f047c38b38056c68da0d30cf5ea189199",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-sprinklers",
+      "sha256": "a08e651b43afc65544a2d9d8aacc819b419b907b1acb73e537ea9f293641001c",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-terrace",
+      "sha256": "c988584e0611e4bdf39ce5eb181b2a41dbfb9e72db35637cbd9f79bfc409dc21",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-touchline",
+      "sha256": "4f3a9bdb9f271c73b1c09c5e29470b7e0b1aaad52b31edbd18fa3c36fed50674",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:ground-tunnel",
+      "sha256": "af2689ae23679c2230cced0939b745af28bdf83cf19e6b54140566c07391ef2f",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-ball-net",
+      "sha256": "1ca79be5be4364a8172cd4a3ea258c9128a55b21d9048c8284f9c23e76d725da",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-ball-spot",
+      "sha256": "75861d7e097312edf5a7b8729087e5f14b809c1a00db6690a606da7582b14114",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-chalk",
+      "sha256": "534b85f6cf44e6904324474cca5418c7f327a6bfd85c9543e11ab95f0bc98c44",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-cobbles",
+      "sha256": "61a1f73f3f0d95f2484e029fcd2522e7441e7ba43385a3ffddc391e7dafce33d",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-corner-flag",
+      "sha256": "69b48a0938ef5def3cf1bffdc3b4b29e26953b5cb6e94085ed7c328ac6d7dd13",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-hoop",
+      "sha256": "bf16e975f619ff093f1d45c66e7e467f4fe0cde5733d5b1b92fc57644b76252b",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-net",
+      "sha256": "56c53e557a5ae24c05ab029c901b0b634193912a07a47bb1c5110a19727609fa",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-studs",
+      "sha256": "8327476f238c088728f730a83074850a47702903d9a1ff04c4ee42681638c988",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-tennis",
+      "sha256": "08dd9a4e99ba2769a46055bf7bc9fb670d8b0ff2d67db35495ab877c844d2cb1",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-wheel",
+      "sha256": "d3a452a6f4916364a7fff2353bbe20d4f50ff8777adc3e7da7045979e411cae5",
+      "mime": "image/jpeg",
+      "source": "library"
+    },
+    {
+      "name": "library:object-whistle",
+      "sha256": "1c75ab594474b45aa11a9070856f3ef90eba1c14d7bbdaa46e176c1d0c0aa6c4",
+      "mime": "image/jpeg",
+      "source": "library"
+    }
+  ],
+  "templates": [],
+  "brand_context": {
+    "sha256": "9387e226a69d6a6f2c070206016bd95e0f8743e014e6877fd10601a06ef73933",
+    "mime": "application/json",
+    "bytes": 53044
+  }
+}
