@@ -13,7 +13,7 @@ schema_version: 1
 identity:
   name: vivatbet
   display_name: "Vivatbet"
-  version: 0.1.0
+  version: 0.1.2
   description: "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
   author:
     name: stromy-org
@@ -21,9 +21,62 @@ identity:
   license: UNLICENSED
   keywords: []
 targets: ["claude"]
-portable_capabilities: {}
+portable_capabilities:
+  plugin-workflows:
+    summary: Workflows authored for this plugin and shipped inside it
+    skills:
+    - getting-started
+  branded-deliverables:
+    summary: Branded documents, decks, charts, diagrams and video rendered server-side in the client's
+      brand
+    skills:
+    - format-prepare-document
+    - format-pptx
+    - format-docx
+    - format-pdf
+    - format-xlsx
+    - format-diagram
+    - format-chart
+    - format-motion
+    - format-guide
+    - format-i18n
+    - format-html-slide-deck
+    - format-branded-pdf
+    - format-explainer-video
+    - format-project-record
+    mcp_servers:
+    - stromy-format
+  toolkit-workflows:
+    summary: Workflows on the toolkit MCP
+    skills:
+    - kit-prospect-contact
+    mcp_servers:
+    - toolkit
 skills:
-  include: []
+  include:
+  - getting-started
+  - format-prepare-document
+  - format-pptx
+  - format-docx
+  - format-pdf
+  - format-xlsx
+  - format-diagram
+  - format-chart
+  - format-motion
+  - format-guide
+  - format-i18n
+  - kit-prospect-contact
+  - format-html-slide-deck
+  - format-branded-pdf
+  - format-explainer-video
+  - format-project-record
+  provider_extras:
+  - skill: format-workspace-cowork
+    providers:
+    - claude
+    capability: cowork-workspace
+    reason: Co-edits SharePoint workspace artifacts through workspace-scoped tools that exist only in
+      a Cowork workspace session.
 marketplace:
   name: vivatbet-marketplace
   repository: https://github.com/stromy-org/vivatbet-marketplace

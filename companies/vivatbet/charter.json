@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "name": "Vivatbet",
+  "meta": {
+    "tier": "producer",
+    "status": "active",
+    "slug": "vivatbet",
+    "name": "Vivatbet",
+    "displayName": "Vivatbet",
+    "industry": "Online sports betting (Belgium, licensed)",
+    "note": "Refreshed brand, decided by William on boards 01-words-delta to 05-line-and-name (2026-12-18 to 2026-12-20); brand book validated 2026-12-20. success and warning were not seen on the site and stay placeholders (charter.provenance.json). Operator: L.B.C SRL; the name and wordmark appear group-wide (.ee/.eu/.ie/.rs sister sites).",
+    "tagline": "Viva matchday.",
+    "website": "https://vivatbet.be",
+    "domain": "vivatbet.be",
+    "locale": [
+      "fr-BE",
+      "nl-BE"
+    ]
+  },
+  "identity": {
+    "category": "A licensed Belgian online sportsbook operated by L.B.C SRL under Belgian Gaming Commission licences published as FA117734 and FA+117734.",
+    "existingAssets": [
+      "Vector wordmark: italic heavy caps, VIVAT lime #C3D82E, BET white, drawn for a dark teal ground (logos/vivatbet-wordmark-on-dark.svg).",
+      "VB monogram, found as a 100 px raster and rebuilt as a vector (logos/vivatbet-monogram-on-dark.svg).",
+      "Client-supplied 512 px PNG of the logo (projects intake)."
+    ],
+    "positioning": {
+      "statement": "The licensed Belgian sportsbook that keeps it clear. Plain odds, plain rules, limits in view.",
+      "audience": "Adults in Belgium who follow their sport closely",
+      "frame": "A licensed Belgian online sportsbook",
+      "difference": "Clarity: plain odds, plain rules, limits always in view",
+      "reason": "Belgian Gaming Commission licences; FR and NL as equals"
+    },
+    "essence": "The licensed Belgian sportsbook that keeps it clear.",
+    "promise": "Clear from kick-off to the final whistle.",
+    "audiences": [
+      {
+        "name": "Engaged adult fans in Belgium (FR and NL)",
+        "primary": true
+      },
+      {
+        "name": "Business partners and affiliates"
+      },
+      {
+        "name": "Regulator and compliance readers"
+      },
+      {
+        "name": "Staff and new hires"
+      }
+    ],
+    "values": [
+      {
+        "name": "Clear",
+        "meaning": "Say what it is, in plain words and plain numbers.",
+        "antiMeaning": "Small print, jargon, hidden conditions."
+      },
+      {
+        "name": "Fair",
+        "meaning": "The same rules for everyone, stated up front.",
+        "antiMeaning": "Hooks, pressure, artificial urgency."
+      },
+      {
+        "name": "In proportion",
+        "meaning": "Sport first; betting stays a small part of it.",
+        "antiMeaning": "Promises of winnings or easy money."
+      }
+    ],
+    "purpose": "To keep sport the main event, with betting as a small, clear and fair part of it.",
+    "personalityTraits": [
+      "precise",
+      "curious",
+      "dry"
+    ],
+    "tagline": "Viva matchday."
+  },
+  "colors": {
+    "primary": "#146665",
+    "secondary": "#19807E",
+    "accent": "#C4D82C",
+    "background": "#062F2E",
+    "backgroundAlt": "#146665",
+    "text": "#FFFFFF",
+    "textLight": "#B6D9D8",
+    "success": "#3FA34D",
+    "warning": "#E0A526",
+    "error": "#FF575A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Chivo",
+      "weight": 800,
+      "embedFamily": "Chivo",
+      "fallbackStack": [
+        "Arial",
+        "sans-serif"
+      ],
+      "webSafe": "Arial",
+      "rightsStatus": "approved",
+      "note": "Picked on board 02-refresh (2026-12-19), option H2; replaces Roboto.",
+      "licence": "ofl"
+    },
+    "body": {
+      "family": "Atkinson Hyperlegible Next",
+      "weight": "400",
+      "embedFamily": "Atkinson Hyperlegible Next",
+      "fallbackStack": [
+        "Arial",
+        "sans-serif"
+      ],
+      "webSafe": "Arial",
+      "rightsStatus": "approved",
+      "note": "Picked on board 02-refresh (2026-12-19), option B2; replaces Roboto.",
+      "licence": "ofl"
+    },
+    "mono": {
+      "family": "Roboto Mono",
+      "weight": "400",
+      "embedFamily": "Roboto Mono",
+      "fallbackStack": [
+        "Consolas",
+        "Courier New",
+        "monospace"
+      ],
+      "webSafe": "Courier New",
+      "note": "Not used on the site; Roboto's own mono as a neutral placeholder.",
+      "licence": "ofl",
+      "rightsStatus": "approved"
+    },
+    "label": {
+      "family": "Atkinson Hyperlegible Next",
+      "weight": "600",
+      "embedFamily": "Atkinson Hyperlegible Next",
+      "fallbackStack": [
+        "Arial",
+        "sans-serif"
+      ],
+      "webSafe": "Arial",
+      "rightsStatus": "approved",
+      "note": "Small labels use the reading face, semibold: the brand has two faces and no third was picked (agent, 2026-12-20).",
+      "licence": "ofl"
+    }
+  },
+  "logo": {
+    "primary": "logos/vivatbet-wordmark-on-dark.svg",
+    "white": "logos/vivatbet-wordmark-on-dark.svg",
+    "whitePng": "logos/vivatbet-wordmark-on-dark.png",
+    "maxWidth": "160pt",
+    "maxHeight": "40pt",
+    "sizing": "contain",
+    "notes": "Two-tone that adapts (02-refresh L2, picked 2026-12-19): on dark VIVAT lime #C3D82E and BET white; on light VIVAT teal #146665 and BET deep teal #062F2E. Letterforms kept exactly as drawn. The VB monogram (mark) is rebuilt as a vector from the wordmark's own V and B, matching the 100 px PNG it replaces as source.",
+    "dark": "logos/vivatbet-wordmark-on-light.svg",
+    "darkPng": "logos/vivatbet-wordmark-on-light.png",
+    "mark": "logos/vivatbet-monogram-on-light.svg",
+    "markWhite": "logos/vivatbet-monogram-on-dark.svg",
+    "usage": {
+      "solidDark": "white",
+      "immersiveDark": "white",
+      "gradient": "white",
+      "photo": "white",
+      "canopySection": "white",
+      "light": "dark",
+      "paper": "dark",
+      "mist": "dark",
+      "oneColorLight": "mono"
+    },
+    "favicons": {
+      "default": "brand",
+      "sizes": [
+        16,
+        32,
+        180,
+        192,
+        512
+      ],
+      "note": "Two drawings. The tab icon (16 and 32 px, favicon.svg) is the lime V with the lime full stop, drawn on the 16 px grid because the VB's counters close at that size (picked by William 2026-12-20, option A). App icons (180 px and up) keep the VB monogram on the deep ground (app-icon.svg), rebuilt as a vector from the wordmark's own V and B.",
+      "set": {
+        "brand": {
+          "svg": "logos/favicon.svg",
+          "png": {
+            "16": "logos/favicon-16.png",
+            "32": "logos/favicon-32.png"
+          },
+          "use": "browser tab and any slot under 58 px"
+        },
+        "app": {
+          "svg": "logos/app-icon.svg",
+          "png": {
+            "180": "logos/favicon-180.png",
+            "192": "logos/favicon-192.png",
+            "512": "logos/favicon-512.png"
+          },
+          "use": "home-screen and app icons, 180 px and up"
+        }
+      }
+    },
+    "mono": "logos/vivatbet-wordmark-on-dark-mono.svg",
+    "monoPng": "logos/vivatbet-wordmark-on-dark-mono.png",
+    "png": "logos/vivatbet-wordmark-on-dark.png"
+  },
+  "document": {
+    "paperSize": "A4",
+    "header": {
+      "logo": true
+    },
+    "footer": {
+      "pageNumbers": true
+    }
+  },
+  "expression": {
+    "visual_grammar": {
+      "headings": {
+        "cssTokens": {
+          "--heading-transform": "none",
+          "--heading-tracking": "-0.01em",
+          "--heading-weight": "800",
+          "--heading-stop": "accent"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "backgrounds": {
+        "cssTokens": {
+          "--canvas-bg": "#062F2E",
+          "--canvas-fg": "#FFFFFF",
+          "--accent-text": "#C4D82C"
+        },
+        "spec": {
+          "canvasBg": "#062F2E",
+          "canvasFg": "#FFFFFF"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "gradients": {
+        "spec": {
+          "wash": "linear-gradient(170deg,#146665 0%,transparent 70%)"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "motifs": {
+        "spec": {
+          "svg": "<svg viewBox=\"0 0 120 40\" width=\"120\" height=\"40\"><path d=\"M60 2v36M34 38a26 26 0 0 1 52 0M2 2h116v36H2z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>",
+          "placement": "mp-center"
+        },
+        "status": "approved",
+        "source": "brand board 03-system (2026-12-20)",
+        "cssTokens": {
+          "--motif-scale": "3",
+          "--motif-opacity": "0.3"
+        }
+      },
+      "photo": {
+        "cssTokens": {
+          "--photo-filter": "grayscale(1) contrast(1.15)",
+          "--photo-scrim": "linear-gradient(180deg,transparent,#062F2ECC)"
+        },
+        "spec": {
+          "duotone": "#14666599"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "elevation": {
+        "cssTokens": {
+          "--shadow": "0 5px 20px rgba(15,77,76,.8)",
+          "--radius": "8px"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "buttons": {
+        "cssTokens": {
+          "--btn-bg": "transparent",
+          "--btn-fg": "#FFFFFF",
+          "--btn-radius": "999px",
+          "--btn-border": "2px solid #FFFFFF"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "iconography": {
+        "cssTokens": {
+          "--icon-stroke": "0",
+          "--icon-fill": "currentColor"
+        },
+        "spec": {
+          "stroke": 0,
+          "fill": "currentColor"
+        },
+        "status": "approved",
+        "source": "brand board 02-refresh (2026-12-19)"
+      },
+      "grid": {
+        "spec": {
+          "layout": {
+            "columns": 8,
+            "margin": "64px",
+            "gap": "24px",
+            "rail": true,
+            "baseline": 24,
+            "maxWidth": "1100px"
+          }
+        },
+        "cssTokens": {
+          "--grid-columns": "8",
+          "--grid-margin": "64px",
+          "--grid-gap": "24px",
+          "--max-width": "1100px"
+        },
+        "status": "approved",
+        "source": "brand board 03-system (2026-12-20)"
+      },
+      "scale": {
+        "cssTokens": {
+          "--h1-size": "48px",
+          "--h2-size": "32px",
+          "--body-size": "16px",
+          "--type-ratio": "1.5"
+        },
+        "status": "approved",
+        "source": "brand board 03-system (2026-12-20)"
+      },
+      "patterns": {
+        "spec": {
+          "image": "linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px)"
+        },
+        "cssTokens": {
+          "--pattern-size": "24px 24px"
+        },
+        "status": "approved",
+        "source": "brand board 03-system (2026-12-20)"
+      },
+      "motion": {
+        "status": "approved",
+        "source": "brand board 03b-web (2026-12-20)",
+        "note": "The motion itself is in expression.motion."
+      }
+    },
+    "device_grammar": {
+      "attitude": {
+        "elasticity": "fluid",
+        "crop": "bleed-only",
+        "rotation": "none"
+      },
+      "composition": {
+        "max_per_view": 3
+      }
+    },
+    "typography": {
+      "roles": [
+        {
+          "use": "headline",
+          "limit": "max 5 words",
+          "orientation": "horizontal"
+        }
+      ]
+    },
+    "motion": {
+      "class": "mo-drift",
+      "feel": "measured, a gentle drift",
+      "signature": {
+        "moving": "The headline drifts up into place, then the lime full stop lands last.",
+        "still": "The headline with its lime full stop, as printed."
+      },
+      "durations": {
+        "feedback": 180,
+        "enter": 560,
+        "exit": 380,
+        "signature": 1200,
+        "stagger": 80
+      },
+      "easings": {
+        "enter": [
+          0.16,
+          1,
+          0.3,
+          1
+        ],
+        "exit": [
+          0.7,
+          0,
+          0.84,
+          0
+        ],
+        "standard": [
+          0.65,
+          0,
+          0.35,
+          1
+        ],
+        "feedback": [
+          0.25,
+          0.1,
+          0.25,
+          1
+        ]
+      }
+    },
+    "colour": {
+      "pairings": [
+        {
+          "fg": "#146665",
+          "bg": "#062F2E",
+          "ratio": 2.14,
+          "use": "forbidden",
+          "fgRole": "primary",
+          "bgRole": "background"
+        },
+        {
+          "fg": "#C4D82C",
+          "bg": "#062F2E",
+          "ratio": 9.08,
+          "use": "text",
+          "fgRole": "accent",
+          "bgRole": "background"
+        },
+        {
+          "fg": "#19807E",
+          "bg": "#062F2E",
+          "ratio": 3.05,
+          "use": "nonText",
+          "fgRole": "secondary",
+          "bgRole": "background"
+        },
+        {
+          "fg": "#B6D9D8",
+          "bg": "#062F2E",
+          "ratio": 9.57,
+          "use": "text",
+          "fgRole": "textLight",
+          "bgRole": "background"
+        },
+        {
+          "fg": "#FFFFFF",
+          "bg": "#062F2E",
+          "ratio": 14.44,
+          "use": "text",
+          "fgRole": "text",
+          "bgRole": "background"
+        },
+        {
+          "fg": "#062F2E",
+          "bg": "#146665",
+          "ratio": 2.14,
+          "use": "forbidden",
+          "fgRole": "background",
+          "bgRole": "primary"
+        },
+        {
+          "fg": "#C4D82C",
+          "bg": "#146665",
+          "ratio": 4.24,
+          "use": "nonText",
+          "fgRole": "accent",
+          "bgRole": "primary"
+        },
+        {
+          "fg": "#19807E",
+          "bg": "#146665",
+          "ratio": 1.42,
+          "use": "forbidden",
+          "fgRole": "secondary",
+          "bgRole": "primary"
+        },
+        {
+          "fg": "#B6D9D8",
+          "bg": "#146665",
+          "ratio": 4.46,
+          "use": "nonText",
+          "fgRole": "textLight",
+          "bgRole": "primary"
+        },
+        {
+          "fg": "#FFFFFF",
+          "bg": "#146665",
+          "ratio": 6.73,
+          "use": "text",
+          "fgRole": "text",
+          "bgRole": "primary"
+        }
+      ]
+    },
+    "web": {
+      "phoneEssential": [
+        "the lime full stop",
+        "pitch lines, cropped by the edge"
+      ],
+      "logoForms": {
+        "full": {
+          "asset": "logos/vivatbet-wordmark-on-dark.svg",
+          "aspect": 6.456,
+          "feature": 0.066
+        },
+        "symbol": {
+          "asset": "logos/vivatbet-monogram-on-dark.svg",
+          "aspect": 1.0,
+          "feature": 0.035
+        },
+        "favicon": {
+          "asset": "logos/favicon.svg",
+          "aspect": 1.0,
+          "feature": 0.0625
+        }
+      },
+      "fluidType": {
+        "ratio_small": 1.25,
+        "ratio_large": 1.5,
+        "min_vw": 360,
+        "max_vw": 1440,
+        "fit_rule": "clamp: slide between the two ends, never past either"
+      },
+      "ui_voice": {
+        "tone": "plain and polite: vous / u, short, says what happened and what to do next",
+        "strings": {
+          "fr": {
+            "cta": "Voir la stat",
+            "error": "Le chargement a échoué. Réessayez.",
+            "empty": "Aucun match à noter pour l'instant.",
+            "loading": "Calcul en cours…"
+          },
+          "nl": {
+            "cta": "Bekijk de stat",
+            "error": "Laden mislukt. Probeer opnieuw.",
+            "empty": "Nog geen wedstrijd om te noteren.",
+            "loading": "Even rekenen…"
+          }
+        }
+      },
+      "contrastApproved": true,
+      "focusColour": "#C4D82C"
+    },
+    "logo": {
+      "levels": [
+        {
+          "id": "full",
+          "asset": "logos/vivatbet-wordmark-on-dark.svg",
+          "minWidthPx": 201,
+          "minHeightPx": 31,
+          "minSize": "201 px wide (53 mm in print)",
+          "use": "slot width >= 201 px; below that, use symbol"
+        },
+        {
+          "id": "symbol",
+          "asset": "logos/vivatbet-monogram-on-dark.svg",
+          "minWidthPx": 58,
+          "minHeightPx": 58,
+          "minSize": "58 px wide (15 mm in print)",
+          "use": "slot width >= 58 px; below that, use favicon"
+        },
+        {
+          "id": "favicon",
+          "asset": "logos/favicon.svg",
+          "minWidthPx": 16,
+          "minHeightPx": 16,
+          "minSize": "16 px wide (4 mm in print)",
+          "use": "browser tab, app icon, avatar: any slot narrower than the symbol's minimum",
+          "opticalSizeNeeded": false,
+          "opticalSize": "drawn for 16 px: lime V and full stop on the pixel grid; its smallest gap, V to stop, is 1 px at 16 px. The VB (app-icon.svg) is the app icon from 180 px."
+        }
+      ]
+    },
+    "accessibility": {
+      "contrastFloor": {
+        "text": 4.5,
+        "nonText": 3.0,
+        "standard": "WCAG 2.x AA"
+      },
+      "reducedMotion": {
+        "behaviour": "final state, no transition",
+        "durationMs": 0
+      },
+      "colourAlone": "never carry meaning by colour alone: pair it with text, an icon or a shape",
+      "focus": {
+        "style": "2px solid ring, 2px offset",
+        "minContrast": 3.0,
+        "colour": "#C4D82C",
+        "chosenOnBoard": true
+      }
+    },
+    "treatments": {
+      "default": "teal-duotone",
+      "note": "One house look, applied downstream, never baked into the pictures. From the photo pick on board 02-refresh (F1) and the sample the pictures were chosen on (04-applications). Text over a picture also needs the overlay in images.overlay.",
+      "looks": {
+        "teal-duotone": {
+          "label": "Teal duotone",
+          "usage": "Every photograph: covers, dividers, backgrounds, posts and banners.",
+          "css_filter": "grayscale(1) contrast(1.15)",
+          "duotone": {
+            "shadows": "#062F2E",
+            "mid": "#146665",
+            "highlights": "#B6D9D8",
+            "strength": 0.6
+          }
+        }
+      }
+    },
+    "status": "approved",
+    "confidence": "approved",
+    "source": "co_created",
+    "evidence": [
+      {
+        "path": "clients/vivatbet/.build-history/boards/02-refresh.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/vivatbet/.build-history/boards/03-system.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/vivatbet/.build-history/boards/03b-web.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/vivatbet/.build-history/boards/04-applications.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/vivatbet/.build-history/boards/05-line-and-name.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      }
+    ],
+    "principles": [
+      "Deep teal carries the page; lime is the highlighter: one number, one link, the full stop. Never a lime block behind long text.",
+      "Every headline ends on a lime full stop, in sentence case.",
+      "One big number with quiet text around it: lead with the fact, then one sentence.",
+      "Two faces: Chivo ExtraBold for headlines and numbers, Atkinson Hyperlegible Next for everything you read.",
+      "Pitch lines frame the picture from the edge; they never run behind or through words.",
+      "Every photograph is a teal duotone of an empty ground or a plain object of the game.",
+      "French and Dutch are equals: same size, same weight, same order on every surface of a kind."
+    ],
+    "visualAxes": {
+      "density": "balanced",
+      "contrast": "high",
+      "symmetry": "controlled-asymmetry",
+      "geometry": "rectilinear",
+      "typeExpression": "expressive",
+      "imageTreatment": {
+        "value": "duotone",
+        "note": "teal duotone photographs (treatments.teal-duotone), no people"
+      },
+      "motifProminence": "accent",
+      "colorRhythm": {
+        "value": "accent-punctuated",
+        "note": "deep teal grounds with lime in small doses"
+      },
+      "ornament": "restrained",
+      "energy": "restrained",
+      "depth": {
+        "value": "layered",
+        "note": "one soft card lift (02-refresh I1)"
+      },
+      "materiality": [
+        "matte"
+      ],
+      "continuity": "settle"
+    },
+    "signatureElements": [
+      "The VIVATBET wordmark: lime and white on dark, teal and deep teal on light.",
+      "The lime full stop that closes every headline.",
+      "Pitch lines cropped by the edge, with the centre circle as a watermark.",
+      "The fine data grid behind numbers and charts.",
+      "Teal duotone photographs of the ground before kick-off and the objects of the game."
+    ],
+    "antiPatterns": [
+      "People, players, punters or recognisable bodies in any picture (Belgian Royal Decree of 27 February 2023).",
+      "Calls to bet, winnings, bonuses, urgency or any suggestion that skill makes you win.",
+      "Moving images longer than five seconds.",
+      "The prevention line shortened, restyled or set as small print.",
+      "3D renders, chips, coins, confetti or cash.",
+      "Real clubs, crests, kits or recognisable stadiums.",
+      "Headlines in capitals, or more than one lime element competing in one view."
+    ]
+  },
+  "charts": {
+    "palette": {
+      "categorical": [
+        "#C4D82C",
+        "#5FB3B1",
+        "#B6D9D8",
+        "#3E8E8C",
+        "#7FA9A8"
+      ]
+    }
+  },
+  "images": {
+    "themes": [
+      {
+        "id": "matchday-empty",
+        "name": "The ground before kick-off",
+        "keywords": [
+          "empty stands",
+          "floodlights",
+          "pitch markings"
+        ],
+        "treatment": "teal duotone, wide, early light",
+        "glyph": "◐"
+      },
+      {
+        "id": "game-objects",
+        "name": "Objects of the game",
+        "keywords": [
+          "ball",
+          "net",
+          "corner flag"
+        ],
+        "treatment": "close-up, hard light, teal duotone",
+        "glyph": "◆"
+      }
+    ],
+    "overlay": {
+      "color": "#062F2E",
+      "opacity": 0.55
+    },
+    "logoVariantOnImage": "white"
+  },
+  "motif": {
+    "name": "Pitch lines and the lime full stop",
+    "rationale": "The lines of the ground carry the picture; the full stop closes every headline.",
+    "devices": {
+      "macro": {
+        "svg": "assets/svg/pitch-lines.svg",
+        "onDark": "assets/svg/pitch-lines-on-dark.svg"
+      },
+      "tile": {
+        "svg": "assets/svg/data-grid.svg",
+        "onDark": "assets/svg/data-grid-on-dark.svg"
+      },
+      "micro": {
+        "svg": "assets/svg/full-stop.svg",
+        "onDark": "assets/svg/full-stop.svg",
+        "glyphs": [
+          {
+            "char": "●",
+            "size": 9,
+            "color": "#C4D82C"
+          }
+        ]
+      }
+    }
+  },
+  "templates": {
+    "html": {
+      "signature": "templates/html/signatures/customer-service/signoff.fragment.html"
+    }
+  }
+}
