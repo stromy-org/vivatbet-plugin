@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "additional_banned_phrases": [
+    "gagnez",
+    "bonus",
+    "sûr",
+    "incroyable"
+  ],
+  "additional_banned_substrings": [],
+  "notes": "Vivatbet L2 from brand board 01-words-delta (W3, approved): avoid-words."
+}

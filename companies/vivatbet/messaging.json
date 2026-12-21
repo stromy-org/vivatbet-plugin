@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "brand": "Vivatbet",
+  "umbrella": "Clear from kick-off to the final whistle.",
+  "pillars": [
+    {
+      "name": "Plain odds",
+      "message": "Odds and markets written so anyone can read them.",
+      "proof": [
+        "One layout for every sport"
+      ]
+    },
+    {
+      "name": "Play in proportion",
+      "message": "Limits and help are part of the product, in view.",
+      "proof": [
+        "Deposit limits",
+        "EPIS check",
+        "arretezvousatemps.be"
+      ]
+    },
+    {
+      "name": "Belgian and licensed",
+      "message": "Regulated in Belgium, in French and in Dutch.",
+      "proof": [
+        "Licences FA117734 and FA+117734"
+      ]
+    }
+  ],
+  "source": {
+    "board": "01-words-delta",
+    "option": "R1",
+    "status": "approved",
+    "date": "2026-12-18"
+  }
+}

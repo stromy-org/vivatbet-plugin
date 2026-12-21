@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/boilerplate.schema.json",
+  "version": "1.0",
+  "description": "Fixed cross-deliverable strings for Vivatbet. Facts as the live site states them; the company description lives in profile.json once picked on board 04-applications.",
+  "$comment": "The licence numbers are regulated claims and are not repeated here. The French prevention line is the wording reported by the regulator. 21+ follows the brand's own responsible-gaming policy, which counts anyone under 21 as a minor (vivatbet.be/fr/information/rules/responsible). The client checks the final wording themselves (William, 2026-12-20). No public phone number was found.",
+  "website": "https://vivatbet.be",
+  "email": "support@vivatbet.be",
+  "address": "Place du Champ de Mars 5, 1050 Ixelles, Belgique",
+  "footer": {
+    "show": true,
+    "left": "Vivatbet · L.B.C SRL",
+    "center": "",
+    "right": "{n} / {total}",
+    "deck": "Vivatbet",
+    "doc": "Vivatbet · L.B.C SRL · Place du Champ de Mars 5, 1050 Ixelles",
+    "pdf": "Vivatbet · L.B.C SRL · Place du Champ de Mars 5, 1050 Ixelles",
+    "showLogo": true
+  },
+  "confidentiality": {
+    "internal": "Usage interne",
+    "internal_nl": "Intern gebruik",
+    "confidential": "Confidentiel",
+    "confidential_nl": "Vertrouwelijk"
+  },
+  "legal": {
+    "copyright": "© {{year}} Vivatbet",
+    "disclaimer": "21+ · Le jeu peut rendre dépendant. Arrêtez-vous à temps ! Plus d'informations sur www.arretezvousatemps.be."
+  },
+  "provenance": {
+    "fields": {
+      "website": {
+        "state": "verified-present",
+        "checkedAt": "2026-12-20",
+        "tier": "live-site",
+        "source": "https://vivatbet.be/fr"
+      },
+      "email": {
+        "state": "verified-present",
+        "checkedAt": "2026-12-20",
+        "tier": "live-site",
+        "source": "https://vivatbet.be/fr/information/about"
+      },
+      "address": {
+        "state": "verified-present",
+        "checkedAt": "2026-12-20",
+        "tier": "live-site",
+        "source": "https://vivatbet.be/fr (site footer)"
+      }
+    }
+  }
+}
