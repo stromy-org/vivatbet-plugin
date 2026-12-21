@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": {
+    "profileSha": "0a5c70cf1448d3e15284fd63a1e410d415c66e909bee251dc26e02afe2971ced",
+    "compiler": "1.0"
+  },
+  "company": {
+    "name": "Vivatbet",
+    "legalName": "L.B.C SRL",
+    "displayName": "Vivatbet",
+    "description": "Vivatbet est un site belge de paris sportifs sous licence, exploité par L.B.C SRL. Les cotes, les règles et les limites y sont affichées en clair, en français et en néerlandais. Le sport d'abord. Le pari reste une petite partie du match.",
+    "website": "https://vivatbet.be",
+    "industry": "Online sports betting (Belgium, licensed)",
+    "headquarters": {
+      "city": "Ixelles",
+      "country": "Belgium"
+    },
+    "publicContact": {
+      "website": "https://vivatbet.be"
+    }
+  },
+  "provenance": {
+    "fields": {
+      "company.legalName": {
+        "state": "verified-present",
+        "checkedAt": "2026-12-20",
+        "tier": "live-site",
+        "source": "https://vivatbet.be/fr (site footer)"
+      },
+      "company.headquarters": {
+        "state": "verified-present",
+        "checkedAt": "2026-12-20",
+        "tier": "live-site",
+        "source": "https://vivatbet.be/fr (site footer)"
+      }
+    }
+  }
+}

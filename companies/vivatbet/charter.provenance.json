@@ -1,0 +1,25 @@
+{
+  "incumbent_measurement": {
+    "date": "2026-12-18",
+    "source": ".build-history/boards/00-inventory.json",
+    "method": "headless Chromium computed styles on vivatbet.be FR/NL",
+    "measured": [
+      "colors.primary",
+      "colors.secondary",
+      "colors.accent",
+      "colors.background",
+      "colors.backgroundAlt",
+      "colors.text",
+      "colors.textLight",
+      "colors.error",
+      "fonts.heading",
+      "fonts.body",
+      "logo.primary"
+    ],
+    "placeholders": {
+      "colors.success": "not seen on the site",
+      "colors.warning": "not seen on the site",
+      "fonts.mono": "not used on the site"
+    }
+  }
+}
