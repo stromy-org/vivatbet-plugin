@@ -1,33 +1,74 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/stromy-org/stromy-org/main/scripts/plugin-package.schema.json
 # CANONICAL plugin package (ORG-PLAN-165) — the ONLY authored source of this
 # plugin's identity, version, targets, skills and marketplace listing. Every
-# provider manifest (plugin.json, mcp.json, .claude-plugin/, .codex-plugin/, and
-# gemini-extension.json only when gemini is a target) and the paired marketplace
-# entry are generated from it:
-# edit here, then run from stromy-org
-#   ./scripts/sync.sh plugin-packages --write --plugin <this repo>
-# Seeded ONCE by the template and never rendered again; .copier-answers.yml is
-# template provenance, never release state. Skills are registered here
-# automatically by the stub and local-skill syncs as they are mirrored in.
+# provider manifest is generated from it: edit here, then run
+#   python3 scripts/render-plugin-package.py --write --plugin <this repo>
+# (from stromy-org). .copier-answers.yml is template provenance, never release state.
 schema_version: 1
 identity:
   name: vivatbet
-  display_name: "Vivatbet"
-  version: 0.1.0
-  description: "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
+  display_name: Vivatbet
+  version: 0.1.1
+  description: 'Claude plugin for Vivatbet: branded documents through stromy-format and verified contact
+    lookups through the toolkit connector'
   author:
     name: stromy-org
   repository: https://github.com/stromy-org/vivatbet-plugin
   license: UNLICENSED
   keywords: []
-targets: ["claude"]
-portable_capabilities: {}
+targets:
+- claude
+portable_capabilities:
+  branded-deliverables:
+    summary: Branded documents, decks, charts, diagrams and video rendered server-side in the client's
+      brand
+    skills:
+    - format-prepare-document
+    - format-html-slide-deck
+    - format-pptx
+    - format-docx
+    - format-pdf
+    - format-branded-pdf
+    - format-xlsx
+    - format-diagram
+    - format-chart
+    - format-motion
+    - format-explainer-video
+    - format-guide
+    - format-project-record
+    - format-workspace-cowork
+    - format-i18n
+    mcp_servers:
+    - stromy-format
+  toolkit-workflows:
+    summary: Workflows on the toolkit MCP
+    skills:
+    - kit-prospect-contact
+    mcp_servers:
+    - toolkit
 skills:
-  include: []
+  include:
+  - format-prepare-document
+  - format-html-slide-deck
+  - format-pptx
+  - format-docx
+  - format-pdf
+  - format-branded-pdf
+  - format-xlsx
+  - format-diagram
+  - format-chart
+  - format-motion
+  - format-explainer-video
+  - format-guide
+  - format-project-record
+  - format-workspace-cowork
+  - format-i18n
+  - kit-prospect-contact
 marketplace:
   name: vivatbet-marketplace
   repository: https://github.com/stromy-org/vivatbet-marketplace
-  description: "Plugin marketplace for Vivatbet plugins"
-  entry_description: "Claude plugin for Vivatbet: branded documents through stromy-format and verified contact lookups through the toolkit connector"
+  description: Plugin marketplace for Vivatbet plugins
+  entry_description: 'Claude plugin for Vivatbet: branded documents through stromy-format and verified
+    contact lookups through the toolkit connector'
   owner:
     name: stromy-org
