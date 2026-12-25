@@ -1,7 +1,11 @@
 {
   "display_name": "Vivatbet",
   "colors": {
-    "primary": "#146665"
+    "primary": "#498887",
+    "accent": "#c4d82c",
+    "ink": "#ffffff",
+    "surface": "#062f2e",
+    "muted": "#b6d9d8"
   },
   "fonts": {
     "heading": {
