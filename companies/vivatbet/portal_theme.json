@@ -1,0 +1,28 @@
+{
+  "display_name": "Vivatbet",
+  "colors": {
+    "primary": "#146665"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Chivo",
+      "fallback": "Arial, sans-serif"
+    },
+    "body": {
+      "family": "Atkinson Hyperlegible Next",
+      "fallback": "Arial, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "ee005dc087231288cfc96fc5b042709736e8c3697ec27431c17edcb2aa2dcec1",
+      "format": "svg"
+    },
+    "dark": {
+      "sha256": "690b1508871e87bd06e3271275dc3ccc1321358f3b70219190794d82e2a75150",
+      "format": "svg"
+    }
+  },
+  "radius": 8,
+  "accentDevice": "none"
+}
