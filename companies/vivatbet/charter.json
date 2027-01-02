@@ -19,12 +19,6 @@
     ]
   },
   "identity": {
-    "category": "A licensed Belgian online sportsbook operated by L.B.C SRL under Belgian Gaming Commission licences published as FA117734 and FA+117734.",
-    "existingAssets": [
-      "Vector wordmark: italic heavy caps, VIVAT lime #C3D82E, BET white, drawn for a dark teal ground (logos/vivatbet-wordmark-on-dark.svg).",
-      "VB monogram, found as a 100 px raster and rebuilt as a vector (logos/vivatbet-monogram-on-dark.svg).",
-      "Client-supplied 512 px PNG of the logo (projects intake)."
-    ],
     "positioning": {
       "statement": "The licensed Belgian sportsbook that keeps it clear. Plain odds, plain rules, limits in view.",
       "audience": "Adults in Belgium who follow their sport closely",
@@ -556,8 +550,7 @@
           "minHeightPx": 16,
           "minSize": "16 px wide (4 mm in print)",
           "use": "browser tab, app icon, avatar: any slot narrower than the symbol's minimum",
-          "opticalSizeNeeded": false,
-          "opticalSize": "drawn for 16 px: lime V and full stop on the pixel grid; its smallest gap, V to stop, is 1 px at 16 px. The VB (app-icon.svg) is the app icon from 180 px."
+          "opticalSizeNeeded": false
         }
       ]
     },
